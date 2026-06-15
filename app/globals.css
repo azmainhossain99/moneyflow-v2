@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: #09090f;
+  color: #f0f0ff;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(108,99,255,0.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(108,99,255,0.5); }
+
+.glass {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.07);
+}
+
+.glass-hover:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(108,99,255,0.3);
+}
+
+.neon-glow { box-shadow: 0 0 16px rgba(108,99,255,0.4); }
+.cyan-glow { box-shadow: 0 0 16px rgba(0,245,212,0.3); }
+.red-glow { box-shadow: 0 0 16px rgba(255,77,109,0.3); }
+
+.neon-border { border-color: rgba(108,99,255,0.5) !important; }
+
+@keyframes pulse-neon {
+  0%, 100% { box-shadow: 0 0 8px rgba(108,99,255,0.3); }
+  50% { box-shadow: 0 0 20px rgba(108,99,255,0.6); }
+}
+.pulse-neon { animation: pulse-neon 3s ease-in-out infinite; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeIn 0.3s ease forwards; }
+
+.num { font-variant-numeric: tabular-nums; }
